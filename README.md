@@ -15,8 +15,8 @@ The smart contract verifies the signature using the user’s public key.
 
 # Program:
 
-### NAME : SUDHARSAN U
-### REG NO : 212225040433
+### NAME : GURURAJ S
+### REG NO : 212225040103
 ```
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
